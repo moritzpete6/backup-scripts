@@ -1,0 +1,7 @@
+# local ignores - moritzpete6
+.pytest_cache/
+.DS_Store
+*.swp
+.env.*.local
+*.tar.gz
+.env
